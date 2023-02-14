@@ -1,6 +1,6 @@
 # Querying Document Fragments and Text
 
-Postman collection: [https://github.com/deception-and-truth-analysis/api-samples/blob/main/D.A.T.A.%20API%20Fragments%20and%20Text.postman_collection.json](https://github.com/deception-and-truth-analysis/api-samples/blob/main/D.A.T.A.%20API%20Fragments%20and%20Text.postman_collection.json)
+[Postman Collection] (https://github.com/deception-and-truth-analysis/api-samples/blob/main/D.A.T.A.%20API%20Fragments%20and%20Text.postman_collection.json)
 
 DATA documents are scored in fragments of ~850 words. Querying these document fragments is a great way to dig deeper into precise sections of any document that are of interest. Through the API, you can retrieve fragments of documents, and of document MD&A sections, their scores, and their full text.
 
